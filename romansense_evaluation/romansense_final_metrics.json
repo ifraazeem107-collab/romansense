@@ -1,0 +1,9 @@
+{
+    "Model": "Word + Character TF-IDF with LinearSVC",
+    "SVM_C": 0.1,
+    "Accuracy": 0.6780238500851788,
+    "Macro_F1": 0.6681743169967463,
+    "Macro_Precision": 0.6724580446301154,
+    "Macro_Recall": 0.6651905771013374,
+    "Test_Samples": 2935
+}

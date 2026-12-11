@@ -1,0 +1,7 @@
+actual,predicted,error_count
+Negative,Neutral,220
+Positive,Neutral,203
+Neutral,Negative,183
+Neutral,Positive,160
+Positive,Negative,109
+Negative,Positive,103
