@@ -1,10 +1,11 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-import joblib
+
 import textwrap
 
-from pathlib import Path
+from src.model_loader import load_model
+
 from scipy.sparse import hstack
 
 
@@ -1220,16 +1221,6 @@ def style_negative_table(df):
 # ==========================================
 # LOAD TRAINED MODEL
 # ==========================================
-
-@st.cache_resource
-def load_model():
-
-    model_path = (
-        Path(__file__).parent / "romansense_model.joblib"
-    )
-
-    return joblib.load(model_path)
-
 
 try:
 

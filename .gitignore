@@ -36,3 +36,10 @@ htmlcov/
 
 # Temporary files
 tempCodeRunnerFile.py
+
+# Dataset files
+*.csv
+*.zip
+
+# Python environment
+.python-version
